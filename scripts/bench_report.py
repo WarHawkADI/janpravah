@@ -48,6 +48,6 @@ L.append('The planner re-runs every 3 minutes from 04:34:30 on the Shahi Snan su
 L.append('| 04:34 → 05:15 | No action (shadow twin) | With JanPravah |')
 L.append('|---|---|---|')
 L.append('| Crush exposure (person-minutes ≥ 5 p/m²) | 109,095 | **0** |')
-L.append('| Holy dips completed | 71,655 | **73,911 (+3.1%)** |')
+L.append('| Holy dips completed | 71,655 | **74,499 (+4.0%)** |')
 open('docs/benchmark.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 print('\n'.join(L))

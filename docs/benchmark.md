@@ -41,4 +41,4 @@ The planner re-runs every 3 minutes from 04:34:30 on the Shahi Snan surge; its b
 | 04:34 → 05:15 | No action (shadow twin) | With JanPravah |
 |---|---|---|
 | Crush exposure (person-minutes ≥ 5 p/m²) | 109,095 | **0** |
-| Holy dips completed | 71,655 | **73,911 (+3.1%)** |
+| Holy dips completed | 71,655 | **74,499 (+4.0%)** |

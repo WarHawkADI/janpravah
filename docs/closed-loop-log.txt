@@ -1,0 +1,56 @@
+04:34:30 PLAN (18.3s) best=Infinity|Infinity|0.35|0|1 pk=4.02 vs cur=5.76 :: Divert 35% of Harsiddhi-bound pilgrims | Quick-snan advisory at the ghats
+04:35:30 live 2.90 Riverside Promenade | pen 0.43 held 0 || shadow 2.85 Riverside Promenade
+04:36:30 live 2.52 Ram Ghat Steps | pen 0.31 held 0 || shadow 2.53 Ram Ghat Steps
+04:37:30 live 3.76 Riverside Promenade | pen 0.32 held 0 || shadow 2.96 Riverside Promenade
+04:37:30 PLAN (18.3s) best=Infinity|520|0.35|0|1 pk=4.70 vs cur=4.81 :: Meter G2 at 520/min
+04:38:30 live 3.99 Riverside Promenade | pen 0.34 held 0 || shadow 2.63 Ram Ghat Steps
+04:39:30 live 3.88 Riverside Promenade | pen 0.44 held 0 || shadow 2.66 Ram Ghat Steps
+04:40:30 live 2.90 Riverside Promenade | pen 0.30 held 0 || shadow 2.97 Riverside Promenade
+04:40:30 PLAN (20.7s) best=Infinity|400|0.35|1|1 pk=4.69 vs cur=5.50 :: Meter G2 at 400/min | Open Return Lane E3 (one-way out)
+04:41:30 live 2.37 Riverside Promenade | pen 0.34 held 0 || shadow 2.81 Riverside Promenade
+04:42:30 live 2.33 Riverside Promenade | pen 0.62 held 0 || shadow 3.06 Riverside Promenade
+04:43:30 live 2.02 Riverside Promenade | pen 0.54 held 0 || shadow 2.86 Ram Ghat Steps
+04:43:30 PLAN (43.7s) best=Infinity|400|0.35|1|1 pk=4.97 vs cur=4.97 :: no change
+04:44:30 live 2.60 Riverside Promenade | pen 0.87 held 0 || shadow 2.72 Ram Ghat Steps
+04:45:30 live 2.35 Riverside Promenade | pen 0.83 held 9 || shadow 2.96 Riverside Promenade
+04:46:30 live 2.18 Riverside Promenade | pen 0.69 held 63 || shadow 3.26 Bazaar Lane (8 m)
+04:46:30 PLAN (65.6s) best=Infinity|400|0.35|1|0 pk=5.08 vs cur=5.30 :: End quick-snan advisory
+04:47:30 live 2.16 Riverside Promenade | pen 0.65 held 159 || shadow 4.00 Bazaar Lane (8 m)
+04:48:30 live 2.91 Riverside Promenade | pen 1.05 held 285 || shadow 5.12 Harsiddhi Approach
+04:49:30 live 2.73 Ram Ghat Steps | pen 0.86 held 417 || shadow 5.96 Harsiddhi Approach
+04:49:30 PLAN (84.9s) best=Infinity|400|0.35|1|0 pk=5.19 vs cur=5.19 :: no change
+04:50:30 live 3.38 Ram Ghat Steps | pen 1.09 held 552 || shadow 6.11 Harsiddhi Approach
+04:51:30 live 3.42 Ram Ghat Steps | pen 1.33 held 684 || shadow 6.11 Harsiddhi Approach
+04:52:30 live 3.43 Ram Ghat Steps | pen 1.52 held 816 || shadow 6.12 Harsiddhi Approach
+04:52:30 PLAN (129.9s) best=520|400|0.35|1|0 pk=4.87 vs cur=5.39 :: Meter G1 at 520/min
+04:53:30 live 3.20 Riverside Promenade | pen 1.83 held 1197 || shadow 6.28 Harsiddhi Approach
+04:54:30 live 4.01 Riverside Promenade | pen 1.79 held 1572 || shadow 6.20 Harsiddhi Approach
+04:55:30 live 4.11 Riverside Promenade | pen 2.01 held 1950 || shadow 6.30 Harsiddhi Approach
+04:55:30 PLAN (85.2s) best=520|400|0.35|1|0 pk=5.27 vs cur=5.27 :: no change
+04:56:30 live 4.36 Riverside Promenade | pen 2.14 held 2325 || shadow 6.19 Harsiddhi Approach
+04:57:30 live 4.52 Riverside Promenade | pen 2.15 held 2703 || shadow 6.26 Harsiddhi Approach
+04:58:30 live 4.37 Riverside Promenade | pen 2.41 held 3069 || shadow 6.34 Harsiddhi Approach
+04:58:30 PLAN (20.2s) best=520|400|0.35|1|0 pk=5.40 vs cur=5.40 :: no change
+04:59:30 live 4.50 Riverside Promenade | pen 2.49 held 3366 || shadow 6.33 Harsiddhi Approach
+05:00:30 live 3.93 Riverside Promenade | pen 2.46 held 3579 || shadow 6.23 Harsiddhi Approach
+05:01:30 live 3.48 Ram Ghat Steps | pen 2.57 held 3717 || shadow 6.30 Harsiddhi Approach
+05:01:30 PLAN (17.9s) best=520|400|0.35|1|0 pk=4.45 vs cur=4.45 :: no change
+05:02:30 live 3.43 Ram Ghat Steps | pen 2.49 held 3771 || shadow 6.28 Harsiddhi Approach
+05:03:30 live 3.52 Ram Ghat Steps | pen 2.45 held 3744 || shadow 6.29 Harsiddhi Approach
+05:04:30 live 3.52 Ram Ghat Steps | pen 1.98 held 3639 || shadow 6.37 Harsiddhi Approach
+05:04:30 PLAN (17.1s) best=520|400|0.35|1|0 pk=4.62 vs cur=4.62 :: no change
+05:05:30 live 3.59 Ram Ghat Steps | pen 1.81 held 3462 || shadow 6.26 Harsiddhi Approach
+05:06:30 live 3.59 Riverside Promenade | pen 2.04 held 3273 || shadow 6.36 Harsiddhi Approach
+05:07:30 live 3.69 Riverside Promenade | pen 1.72 held 3087 || shadow 6.39 Harsiddhi Approach
+05:07:30 PLAN (18.1s) best=520|400|0.35|1|0 pk=4.97 vs cur=4.97 :: no change
+05:08:30 live 3.04 Ram Ghat Steps | pen 1.70 held 2895 || shadow 6.39 Harsiddhi Approach
+05:09:30 live 3.12 Ram Ghat Steps | pen 1.38 held 2706 || shadow 6.32 Harsiddhi Approach
+05:10:30 live 2.95 Riverside Promenade | pen 1.07 held 2514 || shadow 6.35 Harsiddhi Approach
+05:10:30 PLAN (20.4s) best=520|Infinity|0.35|1|0 pk=4.23 vs cur=4.38 :: Lift metering at G2
+05:11:30 live 2.98 Ram Ghat Steps | pen 1.48 held 1998 || shadow 6.35 Harsiddhi Approach
+05:12:30 live 3.06 Ram Ghat Steps | pen 0.54 held 1809 || shadow 6.42 Harsiddhi Approach
+05:13:30 live 3.32 Bazaar Lane (8 m) | pen 0.52 held 1773 || shadow 6.35 Harsiddhi Approach
+05:13:30 PLAN (16.3s) best=520|Infinity|0.35|1|0 pk=4.46 vs cur=4.46 :: no change
+05:14:30 live 3.55 Riverside Promenade | pen 0.27 held 1728 || shadow 6.38 Harsiddhi Approach
+05:15:30 live 2.97 Ram Ghat Steps | pen 0.36 held 1692 || shadow 6.27 Harsiddhi Approach
+crit exposure: live 0 pm, shadow 109095 pm; bathed live 74499 shadow 71655

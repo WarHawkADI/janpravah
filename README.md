@@ -10,7 +10,7 @@ A predictive crowd-safety digital twin for **Simhastha 2028, Ujjain**. It foreca
 10–15 minutes before it happens, simulates 48 possible interventions, and prescribes the safest, least disruptive
 one, with broadcast-ready announcements in Hindi, Marathi, Gujarati and English.
 
-**[▶ Live demo](https://warhawkadi.github.io/janpravah/)** · **[🎬 Demo video](https://github.com/WarHawkADI/janpravah/releases/download/v1.0.0/JanPravah-demo.mp4)** · BUILD 2036 · Frontier 06: *The Rise of New India*
+**[▶ Live demo](https://warhawkadi.github.io/janpravah/)** · **[🎬 Demo video](https://warhawkadi.github.io/janpravah/demo.mp4)** · BUILD 2036 · Frontier 06: *The Rise of New India*
 
 </div>
 
@@ -50,12 +50,12 @@ one, with broadcast-ready announcements in Hindi, Marathi, Gujarati and English.
 
 ## Results (all reproducible from this repo)
 
-**Closed loop, Shahi Snan surge** (`npx tsx scripts/autopilot.ts`): planner re-runs every 3 minutes against the "true" world.
+**Closed loop, Shahi Snan surge** (`npx tsx scripts/autopilot.ts`, log in [docs/closed-loop-log.txt](docs/closed-loop-log.txt)): the planner re-runs every 3 minutes against the "true" world; asymmetric switching costs keep it stable (6 lever changes in 40 minutes).
 
 | 04:34 → 05:15 | No action (shadow twin) | With JanPravah |
 |---|---|---|
 | Crush exposure (person-minutes at ≥ 5 p/m²) | **109,095** | **0** |
-| Holy dips completed | 71,655 | **73,911 (+3.1%)** |
+| Holy dips completed | 71,655 | **74,499 (+4.0%)** |
 
 **Forecast skill vs. baselines** (`npx tsx scripts/benchmark.ts`, 20 cases × 11 zones × 3 scenarios, see [docs/benchmark.md](docs/benchmark.md)):
 
@@ -72,6 +72,14 @@ one, with broadcast-ready announcements in Hindi, Marathi, Gujarati and English.
 reachability of exits from every walkable cell, pilgrim conservation, determinism, shadow-twin fidelity,
 no agent inside walls, an emergent bottleneck, forecast lead time, ≥90% crush-exposure reduction by the best plan,
 and 4-language message coverage.
+
+## Screens
+
+| AI prescription (48 futures, 4-language broadcast) | Shadow twin vs live, autopilot re-planning |
+|---|---|
+| ![Planner recommends a plan tested against 48 futures, with Hindi broadcast text](docs/img/plan.jpg) | ![Left: no-action shadow twin at 6+ p/m². Right: live sector safe under autopilot](docs/img/compare.jpg) |
+
+![Impact at 05:02: 0 person-minutes of crush exposure with JanPravah vs 41,677 in the no-action twin](docs/img/impact.jpg)
 
 ## How it works
 

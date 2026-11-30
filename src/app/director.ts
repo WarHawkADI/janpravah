@@ -11,7 +11,7 @@ export interface Step {
   /** Simulated clock (s after midnight) the step must reach before `enter` (fast-forwards if needed). */
   atClock?: number;
   enter?: (c: Controller) => Promise<void> | void;
-  tick?: (c: Controller, t: number) => void;
+  tick?: (c: Controller, t: number, dur: number) => void;
 }
 
 const hm = (h: number, m: number, s = 0) => h * 3600 + m * 60 + s;
@@ -77,8 +77,11 @@ export const DEMO_STEPS: Step[] = [
     dur: 11,
     speed: 0.5,
     highlight: 'comms',
-    tick: (c, t) => {
-      c.langIndex = [0, 2, 3, 1][Math.min(3, Math.floor(t / 2.6))];
+    tick: (c, t, dur) => {
+      // हिन्दी → मराठी → ગુજરાતી → English, then back to हिन्दी while the Hindi PA clip plays
+      const hindiFrom = Math.max(dur * 0.62, dur - 10);
+      if (t >= hindiFrom) c.langIndex = 0;
+      else c.langIndex = [0, 2, 3, 1][Math.min(3, Math.floor((t / hindiFrom) * 4))];
     },
   },
   {
@@ -201,8 +204,13 @@ export class Director {
   async update(dt: number) {
     if (!this.running) return;
     if (this.entering) {
+      if (!this.c.video) {
+        // live: keep animations (e.g. the futures counter) moving while the AI works
+        this.c.presTime += dt;
+        this.c.emit();
+        return;
+      }
       await this.entering;
-      if (!this.c.video) return; // live: resume on next frame
     }
     const st = this.steps[this.idx];
     const step = Math.min(dt, st.dur - this.tStep);
@@ -211,7 +219,7 @@ export class Director {
     if (speed > 0) this.c.advance(speed * step);
     if (this.c.video) await this.c.settle();
     this.tStep += step;
-    st.tick?.(this.c, this.tStep);
+    st.tick?.(this.c, this.tStep, st.dur);
     if (this.tStep >= st.dur - 1e-6) this.next();
     this.c.emit();
   }
