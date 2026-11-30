@@ -1,0 +1,17 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+3%",
+  "steps": [
+    { "id": "intro", "text": "This is JanPravah: a live digital twin of the Ram Ghat sector in Ujjain, built for Simhastha twenty twenty-eight." },
+    { "id": "physics", "text": "Every dot is three pilgrims. They move by crowd physics. The denser it gets ahead, the slower people walk, so queues and bottlenecks emerge on their own." },
+    { "id": "green", "text": "Four thirty-four a.m. Every zone is green. A camera that only counts heads would see nothing wrong." },
+    { "id": "forecast", "text": "But JanPravah looks ahead. Upstream sensors show a surge heading for Harsiddhi Marg. Six forecast futures agree: the approach to the eight-metre Bazaar Lane reaches crush density in fourteen minutes." },
+    { "id": "plan", "text": "Instead of an alarm, it builds a plan. It simulates forty-eight combinations of gate metering, diversions, exit lanes and P.A. advisories, and ranks them: crush risk first, delay to pilgrims second." },
+    { "id": "comms", "text": "Every action ships with ready-to-broadcast messages in Hindi, Marathi, Gujarati and English, for loudspeakers, signboards, the pilgrim app, and cell broadcast.", "extra": { "voice": "hi-IN-SwaraNeural", "rate": "+0%", "text": "राम घाट पर क्षमता पूरी है। कम भीड़ वाले नरसिंह घाट या नए पश्चिम घाट पर जाएँ — वही पवित्र क्षिप्रा, केवल छह मिनट दूर।" } },
+    { "id": "approve", "text": "The operator approves in one click. A shadow twin keeps running the very same crowd, with no action." },
+    { "id": "ff", "text": "Same crowd. Same minute. Without action, the approach locks above six people per square metre: crush conditions. With JanPravah, it stays safe." },
+    { "id": "adapt", "text": "And it keeps re-planning. Every new risk triggers another forty-eight-future search, so each measure switches on only when it's needed." },
+    { "id": "impact", "text": "IMPACT_PLACEHOLDER" },
+    { "id": "outro", "text": "JanPravah. From counting crowds, to steering them. Built for Ujjain, and ready for every Kumbh, stadium and railway station in India." }
+  ]
+}
