@@ -394,7 +394,7 @@ export function drawScene(ctx: CanvasRenderingContext2D, sim: Sim, o: DrawOpts) 
     let minY = 1e9;
     for (let j = 0; j < DH; j++)
       for (let i = 0; i < DW; i++) {
-        if (o.hotspot[j * DW + i] < 5) continue;
+        if (o.hotspot[j * DW + i] < 4.5) continue; // approaching-crush band (ensemble mean of member maxima)
         ctx.fillRect(i * DC * s, j * DC * s, DC * s, DC * s);
         ctx.strokeRect(i * DC * s + 0.5, j * DC * s + 0.5, DC * s - 1, DC * s - 1);
         sx += i;

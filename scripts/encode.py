@@ -37,9 +37,9 @@ if cards:
 n_video = 3 if cards else 1
 filters = []
 if cards:
-    filters.append(f'[0:v]format=yuv420p,fade=t=in:st=0:d=0.6,fade=t=out:st={offset - 0.5}:d=0.5[v0]')
-    filters.append('[1:v]format=yuv420p,fade=t=in:st=0:d=0.5[v1]')
-    filters.append(f'[2:v]format=yuv420p,fade=t=in:st=0:d=0.6,fade=t=out:st={END - 0.8}:d=0.8[v2]')
+    filters.append(f'[0:v]scale=out_range=tv:out_color_matrix=bt709,format=yuv420p,fade=t=in:st=0:d=0.6,fade=t=out:st={offset - 0.5}:d=0.5[v0]')
+    filters.append('[1:v]scale=out_range=tv:out_color_matrix=bt709,format=yuv420p,fade=t=in:st=0:d=0.5[v1]')
+    filters.append(f'[2:v]scale=out_range=tv:out_color_matrix=bt709,format=yuv420p,fade=t=in:st=0:d=0.6,fade=t=out:st={END - 0.8}:d=0.8[v2]')
     filters.append('[v0][v1][v2]concat=n=3:v=1:a=0[v]')
     vmap = '[v]'
 else:
@@ -54,7 +54,7 @@ filters.append(f'{mix}amix=inputs={len(clips)}:normalize=0:dropout_transition=0,
 cmd += [
     '-filter_complex', ';'.join(filters),
     '-map', vmap, '-map', '[aout]',
-    '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-r', str(FPS),
+    '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-r', str(FPS),
     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000',
     '-movflags', '+faststart', out,
 ]

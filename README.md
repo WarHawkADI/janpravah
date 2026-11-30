@@ -10,11 +10,11 @@ A predictive crowd-safety digital twin for **Simhastha 2028, Ujjain**. It foreca
 10–15 minutes before it happens, simulates 48 possible interventions, and prescribes the safest, least disruptive
 one, with broadcast-ready announcements in Hindi, Marathi, Gujarati and English.
 
-**[▶ Live demo](https://warhawkadi.github.io/janpravah/)** · **[🎬 Demo video](https://warhawkadi.github.io/janpravah/demo.mp4)** · BUILD 2036 · Frontier 06: *The Rise of New India*
+**[▶ Live demo](https://warhawkadi.github.io/janpravah/)** · **[🎬 Demo video (3 min)](https://warhawkadi.github.io/janpravah/demo.mp4)** · **[📑 Deck (PDF)](docs/JanPravah_BUILD2036.pdf)** · BUILD 2036 · Frontier 06: *The Rise of New India*
 
 </div>
 
-![JanPravah dashboard: forecast alert 14 minutes before a crush at the Bazaar Lane bottleneck](docs/img/alert.jpg)
+![JanPravah console at 04:34: crush forecast 14 minutes ahead at the Bazaar Lane bottleneck, predicted-crush overlay, a plan tested against 48 futures, and the Hindi broadcast](docs/img/plan.jpg)
 
 ---
 
@@ -75,11 +75,13 @@ and 4-language message coverage.
 
 ## Screens
 
-| AI prescription (48 futures, 4-language broadcast) | Shadow twin vs live, autopilot re-planning |
+| Broadcast-ready messages (हिन्दी · मराठी · ગુજરાતી · English) | Shadow twin vs live, autopilot re-planning |
 |---|---|
-| ![Planner recommends a plan tested against 48 futures, with Hindi broadcast text](docs/img/plan.jpg) | ![Left: no-action shadow twin at 6+ p/m². Right: live sector safe under autopilot](docs/img/compare.jpg) |
+| ![Plan card with broadcast messages in four languages](docs/img/comms.jpg) | ![Left: no-action shadow twin at 6+ p/m². Right: live sector safe under autopilot](docs/img/compare.jpg) |
 
-![Impact at 05:02: 0 person-minutes of crush exposure with JanPravah vs 41,677 in the no-action twin](docs/img/impact.jpg)
+![Impact at 05:01 in the recorded demo: 3 person-minutes of crush exposure with JanPravah vs 36,706 in the no-action twin](docs/img/impact.jpg)
+
+*Recorded demo run (browser autopilot, 04:34 → 05:01): 3 vs 36,706 crush person-minutes (−99.99%). The headless closed-loop test above uses a fixed 3-minute re-plan cadence, hence slightly different numbers.*
 
 ## How it works
 
