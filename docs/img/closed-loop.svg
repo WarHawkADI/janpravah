@@ -1,0 +1,42 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='340' viewBox='0 0 900 340' font-family='Segoe UI, Helvetica, Arial, sans-serif'>
+<rect width='900' height='340' rx='16' fill='#0b1221'/>
+<text x='30' y='32' fill='#e7ecf5' font-size='17' font-weight='700'>Closed loop · worst-zone peak density, Shahi Snan surge (persons/m²)</text>
+<rect x='60' y='56.0' width='800' height='62.9' fill='#f43f5e' opacity='0.10'/>
+<line x1='60' x2='860' y1='276.0' y2='276.0' stroke='#1f2a40'/>
+<text x='52' y='280.0' fill='#8b97ad' font-size='11.5' text-anchor='end'>0</text>
+<line x1='60' x2='860' y1='244.6' y2='244.6' stroke='#1f2a40'/>
+<text x='52' y='248.6' fill='#8b97ad' font-size='11.5' text-anchor='end'>1</text>
+<line x1='60' x2='860' y1='213.1' y2='213.1' stroke='#1f2a40'/>
+<text x='52' y='217.1' fill='#8b97ad' font-size='11.5' text-anchor='end'>2</text>
+<line x1='60' x2='860' y1='181.7' y2='181.7' stroke='#1f2a40'/>
+<text x='52' y='185.7' fill='#8b97ad' font-size='11.5' text-anchor='end'>3</text>
+<line x1='60' x2='860' y1='150.3' y2='150.3' stroke='#1f2a40'/>
+<text x='52' y='154.3' fill='#8b97ad' font-size='11.5' text-anchor='end'>4</text>
+<line x1='60' x2='860' y1='118.9' y2='118.9' stroke='#1f2a40'/>
+<text x='52' y='122.9' fill='#8b97ad' font-size='11.5' text-anchor='end'>5</text>
+<line x1='60' x2='860' y1='87.4' y2='87.4' stroke='#1f2a40'/>
+<text x='52' y='91.4' fill='#8b97ad' font-size='11.5' text-anchor='end'>6</text>
+<line x1='60' x2='860' y1='56.0' y2='56.0' stroke='#1f2a40'/>
+<text x='52' y='60.0' fill='#8b97ad' font-size='11.5' text-anchor='end'>7</text>
+<line x1='60' x2='860' y1='118.9' y2='118.9' stroke='#f43f5e' stroke-dasharray='6 5'/>
+<text x='856' y='111.9' fill='#fb7185' font-size='12' text-anchor='end' font-weight='700'>crush risk ≥ 5 p/m²</text>
+<line x1='100.0' x2='100.0' y1='56' y2='276' stroke='#a78bfa' stroke-opacity='0.35' stroke-dasharray='2 4'/>
+<line x1='160.0' x2='160.0' y1='56' y2='276' stroke='#a78bfa' stroke-opacity='0.35' stroke-dasharray='2 4'/>
+<line x1='280.0' x2='280.0' y1='56' y2='276' stroke='#a78bfa' stroke-opacity='0.35' stroke-dasharray='2 4'/>
+<line x1='400.0' x2='400.0' y1='56' y2='276' stroke='#a78bfa' stroke-opacity='0.35' stroke-dasharray='2 4'/>
+<line x1='760.0' x2='760.0' y1='56' y2='276' stroke='#a78bfa' stroke-opacity='0.35' stroke-dasharray='2 4'/>
+<text x='60.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>04:35</text>
+<text x='160.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>04:40</text>
+<text x='260.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>04:45</text>
+<text x='360.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>04:50</text>
+<text x='460.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>04:55</text>
+<text x='560.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>05:00</text>
+<text x='660.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>05:05</text>
+<text x='760.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>05:10</text>
+<text x='860.0' y='296' fill='#8b97ad' font-size='11.5' text-anchor='middle'>05:15</text>
+<polyline points='60.0,186.4 80.0,196.5 100.0,183.0 120.0,193.3 140.0,192.4 160.0,182.7 180.0,187.7 200.0,179.8 220.0,186.1 240.0,190.5 260.0,183.0 280.0,173.5 300.0,150.3 320.0,115.1 340.0,88.7 360.0,84.0 380.0,84.0 400.0,83.7 420.0,78.6 440.0,81.1 460.0,78.0 480.0,81.5 500.0,79.3 520.0,76.7 540.0,77.1 560.0,80.2 580.0,78.0 600.0,78.6 620.0,78.3 640.0,75.8 660.0,79.3 680.0,76.1 700.0,75.2 720.0,75.2 740.0,77.4 760.0,76.4 780.0,76.4 800.0,74.2 820.0,76.4 840.0,75.5 860.0,78.9' fill='none' stroke='#f43f5e' stroke-width='3'/>
+<polyline points='60.0,184.9 80.0,196.8 100.0,157.8 120.0,150.6 140.0,154.1 160.0,184.9 180.0,201.5 200.0,202.8 220.0,212.5 240.0,194.3 260.0,202.1 280.0,207.5 300.0,208.1 320.0,184.5 340.0,190.2 360.0,169.8 380.0,168.5 400.0,168.2 420.0,175.4 440.0,150.0 460.0,146.8 480.0,139.0 500.0,133.9 520.0,138.7 540.0,134.6 560.0,152.5 580.0,166.6 600.0,168.2 620.0,165.4 640.0,165.4 660.0,163.2 680.0,163.2 700.0,160.0 720.0,180.5 740.0,177.9 760.0,183.3 780.0,182.3 800.0,179.8 820.0,171.7 840.0,164.4 860.0,182.7' fill='none' stroke='#5eead4' stroke-width='3'/>
+<rect x='60' y='308' width='22' height='4' fill='#f43f5e'/><text x='90' y='314' fill='#e7ecf5' font-size='12.5'>No action (shadow twin): 109,095 crush person-minutes</text>
+<rect x='460' y='308' width='22' height='4' fill='#5eead4'/><text x='490' y='314' fill='#e7ecf5' font-size='12.5'>With JanPravah: 0 · +4.0% holy dips</text>
+<text x='880' y='44' fill='#a78bfa' font-size='11' text-anchor='end'>┆ = plan change by MPC autopilot</text>
+</svg>
